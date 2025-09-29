@@ -1,0 +1,1 @@
+- [x] Reversed the dark theme changes on LostAndFound page
